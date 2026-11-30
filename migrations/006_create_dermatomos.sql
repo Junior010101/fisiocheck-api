@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS dermatomos (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT NOT NULL,
+    segmento VARCHAR(50) NOT NULL,
+    area_cutanea TEXT NOT NULL
+);
