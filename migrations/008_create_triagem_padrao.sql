@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS triagem_padrao (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT NOT NULL,
+    id_triagem INTEGER NOT NULL,
+    padrao VARCHAR(100) NOT NULL,
+    FOREIGN KEY (id_triagem) REFERENCES triagem(id)
+);
